@@ -4,14 +4,18 @@
  - Now add your Package settings-->**Tools**>**Manager Nuget Manage for solution**>**Settings**> **Add button** >**Name** and **source** > **Update**
  
  - `Name : Migrate`
- - `Source: https://nuget.pkg.github.com/<USERNAME>/index.json`
+ - `Source: https://nuget.pkg.github.com/Atiqur-Himel/index.json`
  
  ***Adding then  pop  up dialogue will come***
-  - `userName - <USERNAME>`
-  - `Password - <TOKEN>`
+  - `userName - Atiqur-Himel`
+  - `Password - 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`
 
-   or this shortcut help you 
+   **or this shortcut help you **
+
    - ` dotnet nuget add source https://nuget.pkg.github.com/Atiqur-Himel/index.json --name Migrate --username Atiqur-Himel --password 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`
+  
+**This the format given below.**
+
    - `dotnet nuget add source https://nuget.pkg.github.com/<USERNAME>/index.json --name <NAME> --username <USERNAME> --password <PAT>`
  
  **Note:** 
