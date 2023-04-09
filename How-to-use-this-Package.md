@@ -1,5 +1,5 @@
 
-### To Download this Package
+### Add Package in Manager Nuget Manage for solution
 - Now add your Package settings-->**Tools**>**Manager Nuget Manage for solution**>**Settings**> **Add button** >**Name** and **source** > **Update**
  
  - `Name : Migrate`
