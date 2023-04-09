@@ -1,3 +1,4 @@
+Before using this package you need to setting part ,this wiki is given Above
 
 ### Add Package into Nuget Package Manager 
 
