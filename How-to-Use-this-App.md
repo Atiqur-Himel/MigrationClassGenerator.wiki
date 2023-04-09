@@ -1,3 +1,4 @@
+- Before using this package you need to [Settings](/Atiqur-Himel/MigrationClassGenerator/wiki/1.-Settings) part.
 
   ### Install global tool
 
