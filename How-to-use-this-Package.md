@@ -24,7 +24,7 @@
       </ItemGroup>
 
 
-### Then
+### Install Package
 
  - `dotnet restore`
  - `dotnet tool install --global MigrationClassGenerator`
@@ -33,11 +33,11 @@
 
  - `dotnet tool install -g MigrationClassGenerator --version 1.0.0`
 
- ### Finally
+ ### To get Final output
 
  - `migrate-mongo --create <classname>`
 
- ### Uninstall
+ ### Uninstall Pckage
  - `dotnet tool uninstall --global MigrationClassGenerator`
  
 
