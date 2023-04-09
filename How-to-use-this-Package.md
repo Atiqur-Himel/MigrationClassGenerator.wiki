@@ -11,8 +11,8 @@
   - `Password - <TOKEN>`
 
    or this shortcut help you 
-
- ` - dotnet nuget add source https://nuget.pkg.github.com/<USERNAME>/index.json --name <NAME> --username <USERNAME> --password <PAT>`
+   - ` dotnet nuget add source https://nuget.pkg.github.com/Atiqur-Himel/index.json --name Migrate --username Atiqur-Himel --password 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`
+   - `dotnet nuget add source https://nuget.pkg.github.com/<USERNAME>/index.json --name <NAME> --username <USERNAME> --password <PAT>`
  
  **Note:** 
 
