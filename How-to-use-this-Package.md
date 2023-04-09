@@ -1,6 +1,7 @@
 
-### Add Package in Manager Nuget Manage for solution
-- Now add your Package settings-->**Tools**>**Manager Nuget Manage for solution**>**Settings**> **Add button** >**Name** and **source** > **Update**
+### Add Package into Nuget Package Manager 
+
+ - Now add your Package settings-->**Tools**>**Manager Nuget Manage for solution**>**Settings**> **Add button** >**Name** and **source** > **Update**
  
  - `Name : Migrate`
  - `Source: https://nuget.pkg.github.com/<USERNAME>/index.json`
