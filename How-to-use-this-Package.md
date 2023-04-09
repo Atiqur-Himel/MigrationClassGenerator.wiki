@@ -1,4 +1,4 @@
-Before using this package you need to #Settings part ,this wiki is given Above
+Before using this package you need to [Settings](/Atiqur-Himel/MigrationClassGenerator/wiki/How-to-Use-this-App#settings) part ,this wiki is given Above
 
 ### Add Package into Nuget Package Manager 
 
