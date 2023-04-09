@@ -4,7 +4,7 @@
  
  - `Name : Migrate`
  - `Source: https://nuget.pkg.github.com/<USERNAME>/index.json`
-
+ 
  ***Adding then  pop  up dialogue will come***
   - `userName - <USERNAME>`
   - `Password - <TOKEN>`
@@ -12,7 +12,11 @@
    or this shortcut help you 
 
  ` - dotnet nuget add source https://nuget.pkg.github.com/<USERNAME>/index.json --name <NAME> --username <USERNAME> --password <PAT>`
- 
+ **Note:** 
+ - <USERNAME> is : Atiqur-Himel
+ - <TOKEN> is : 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
+ - <NAME> is AnyName
+
 ### Add this code into csproj
 
     <ItemGroup>
