@@ -16,11 +16,11 @@
 
    - ` dotnet nuget add source https://nuget.pkg.github.com/Atiqur-Himel/index.json --name Migrate --username Atiqur-Himel --password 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`
   
-**This the format given below.**
+_This the format given below._
 
    - `dotnet nuget add source https://nuget.pkg.github.com/<USERNAME>/index.json --name <NAME> --username <USERNAME> --password <PAT>`
  
- **Note:** 
+ _Note:_
 
  - `<USERNAME> is : Atiqur-Himel`
  - `<TOKEN> is : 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`
