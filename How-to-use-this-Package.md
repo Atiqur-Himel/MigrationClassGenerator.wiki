@@ -7,7 +7,8 @@
  - `Name : Migrate`
  - `Source: https://nuget.pkg.github.com/Atiqur-Himel/index.json`
  
- ***Adding then  pop  up dialogue will come***
+ _Adding then  pop  up dialogue will come_
+
   - `userName - Atiqur-Himel`
   - `Password - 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`
 
