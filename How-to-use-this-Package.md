@@ -12,7 +12,7 @@
   - `userName - Atiqur-Himel`
   - `Password - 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`
 
-   **or this shortcut help you **
+   _or this shortcut help you must_
 
    - ` dotnet nuget add source https://nuget.pkg.github.com/Atiqur-Himel/index.json --name Migrate --username Atiqur-Himel --password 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`
   
